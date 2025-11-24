@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+.env
+env/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Logs and checkpoints
+logs/
+*.log
+*.pth
+*.pt
+
+# Generated outputs
+outputs/
+outputs_dncnn/
+outputs_set12/
+outputs_set68/
